@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c1830">
+<meta name="format-detection" content="telephone=no,date=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>第三次旅行</title>
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <script type="module" crossorigin src="./assets/index-CHQ9AjnM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CtHbMhr3.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div id="markers"></div>
+<div id="bubble" role="status" hidden></div>
+
+<div id="hud" hidden>
+  <p id="hint"></p>
+  <div id="lamps" aria-hidden="true"></div>
+  <p id="how"></p>
+  <div class="acts"><button id="showBtn" class="textbtn" type="button" hidden>放映全部照片</button><button id="letterBtn" class="textbtn" type="button" hidden>再讀一次信</button></div>
+</div>
+
+<div id="wake"></div>
+
+<section id="panel" hidden>
+  <header><h2 id="pTitle"></h2><p id="pDate"></p><span id="pCount" aria-live="polite"></span></header>
+  <nav id="tabs" aria-label="章節" hidden></nav>
+  <div id="stack"></div>
+  <div class="acts"><button id="pAll" class="textbtn" type="button">全部看</button><button id="pAgain" class="textbtn" type="button" hidden>再玩一次</button><button id="pClose" class="textbtn" type="button">回到小世界</button></div>
+</section>
+
+<section id="wall" hidden>
+  <header><h2 id="wTitle"></h2><span id="wCount"></span></header>
+  <div id="wallBody"></div>
+  <button id="wClose" class="textbtn" type="button">回到大圖</button>
+</section>
+
+<div id="treeBar" hidden><p id="treeTip"></p><button id="treeHome" class="textbtn" type="button">回到小世界</button></div>
+
+<section id="gift" hidden>
+  <div id="giftCard"></div>
+  <p id="giftWhere"></p>
+  <div class="acts"><button id="giftNext" class="textbtn" type="button">拆下一張</button><button id="giftClose" class="textbtn" type="button">回到小世界</button></div>
+</section>
+
+<main id="album" hidden></main>
+
+<section id="letter" hidden>
+  <article id="sheet">
+    <svg id="postmark" viewBox="0 0 120 84" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="40" cy="42" r="32"/><circle cx="40" cy="42" r="22"/><path d="M74 26q8-7 16 0t16 0 12-2M76 37q8-7 16 0t16 0 10-2M76 48q8-7 16 0t16 0 10-2M74 59q8-7 16 0t16 0 12-2"/></g><text x="40" y="47" text-anchor="middle" font-size="14" fill="currentColor">12.25</text></svg>
+    <div id="letterBody"></div>
+    <div id="letterEnd" hidden>
+      <button id="letterShow" class="textbtn ink" type="button">放映全部照片</button>
+      <button id="letterClose" class="textbtn ink" type="button">回到小世界</button>
+      <button id="again" class="textbtn ink quiet" type="button">從頭再走一次</button>
+    </div>
+  </article>
+</section>
+
+<section id="gate">
+  <div id="tagWrap">
+    <svg id="string" viewBox="0 0 60 200" preserveAspectRatio="none" aria-hidden="true"><path d="M29 0C22 70 38 120 30 200M33 0C42 60 24 130 31 200" fill="none" stroke="#b9853f" stroke-width="1.6"/></svg>
+    <div id="tag">
+      <i id="hole" aria-hidden="true"></i>
+      <p class="lab">目的地</p>
+      <h1>第三次旅行</h1>
+      <div class="row"><div><p class="lab">出發</p><p>12 月 25 日</p></div></div>
+      <div id="cells" role="img" aria-label="四位數密碼"><b></b><b></b><b></b><b></b></div>
+      <p id="msg" role="status">四個數字，你知道的</p>
+    </div>
+  </div>
+  <div id="pad"></div>
+</section>
+
+<section id="show" hidden>
+  <div id="sStage"></div>
+  <i id="sLine" aria-hidden="true"><i id="sBar"></i></i>
+  <div id="sText"><div id="sWhere"><p id="sTitle"></p><p id="sDate"></p></div><p id="sCap"></p></div>
+  <p id="sTip">點一下可以暫停</p>
+  <div id="sCtl"><span id="sCount"></span><button id="sPlay" class="textbtn" type="button">繼續</button><button id="sFirst" class="textbtn" type="button">從頭播</button><button id="sClose" class="textbtn" type="button">關閉</button></div>
+</section>
+
+<button id="mute" type="button" aria-label="關閉音樂" aria-pressed="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/><path class="slash" d="M3 3l18 18"/></svg>
+</button>
+<div id="veil" aria-hidden="true"></div>
+<div id="rotate">把手機轉正，比較好看</div>
+</body>
+</html>
