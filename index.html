@@ -10,8 +10,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>第三次旅行</title>
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
-  <script type="module" crossorigin src="./assets/index-DwsAIVcN.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ii2b4utb.css">
+  <script type="module" crossorigin src="./assets/index-CHQ9AjnM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CtHbMhr3.css">
 </head>
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
@@ -23,13 +23,30 @@
   <p id="hint"></p>
   <div id="lamps" aria-hidden="true"></div>
   <p id="how"></p>
-  <button id="letterBtn" class="textbtn" type="button" hidden>再讀一次信</button>
+  <div class="acts"><button id="showBtn" class="textbtn" type="button" hidden>放映全部照片</button><button id="letterBtn" class="textbtn" type="button" hidden>再讀一次信</button></div>
 </div>
 
-<section id="panel" aria-live="polite" hidden>
-  <header><h2 id="pTitle"></h2><p id="pDate"></p><span id="pCount"></span></header>
+<div id="wake"></div>
+
+<section id="panel" hidden>
+  <header><h2 id="pTitle"></h2><p id="pDate"></p><span id="pCount" aria-live="polite"></span></header>
+  <nav id="tabs" aria-label="章節" hidden></nav>
   <div id="stack"></div>
-  <button id="pClose" class="textbtn" type="button">回到小世界</button>
+  <div class="acts"><button id="pAll" class="textbtn" type="button">全部看</button><button id="pAgain" class="textbtn" type="button" hidden>再玩一次</button><button id="pClose" class="textbtn" type="button">回到小世界</button></div>
+</section>
+
+<section id="wall" hidden>
+  <header><h2 id="wTitle"></h2><span id="wCount"></span></header>
+  <div id="wallBody"></div>
+  <button id="wClose" class="textbtn" type="button">回到大圖</button>
+</section>
+
+<div id="treeBar" hidden><p id="treeTip"></p><button id="treeHome" class="textbtn" type="button">回到小世界</button></div>
+
+<section id="gift" hidden>
+  <div id="giftCard"></div>
+  <p id="giftWhere"></p>
+  <div class="acts"><button id="giftNext" class="textbtn" type="button">拆下一張</button><button id="giftClose" class="textbtn" type="button">回到小世界</button></div>
 </section>
 
 <main id="album" hidden></main>
@@ -39,6 +56,7 @@
     <svg id="postmark" viewBox="0 0 120 84" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="40" cy="42" r="32"/><circle cx="40" cy="42" r="22"/><path d="M74 26q8-7 16 0t16 0 12-2M76 37q8-7 16 0t16 0 10-2M76 48q8-7 16 0t16 0 10-2M74 59q8-7 16 0t16 0 12-2"/></g><text x="40" y="47" text-anchor="middle" font-size="14" fill="currentColor">12.25</text></svg>
     <div id="letterBody"></div>
     <div id="letterEnd" hidden>
+      <button id="letterShow" class="textbtn ink" type="button">放映全部照片</button>
       <button id="letterClose" class="textbtn ink" type="button">回到小世界</button>
       <button id="again" class="textbtn ink quiet" type="button">從頭再走一次</button>
     </div>
@@ -58,6 +76,14 @@
     </div>
   </div>
   <div id="pad"></div>
+</section>
+
+<section id="show" hidden>
+  <div id="sStage"></div>
+  <i id="sLine" aria-hidden="true"><i id="sBar"></i></i>
+  <div id="sText"><div id="sWhere"><p id="sTitle"></p><p id="sDate"></p></div><p id="sCap"></p></div>
+  <p id="sTip">點一下可以暫停</p>
+  <div id="sCtl"><span id="sCount"></span><button id="sPlay" class="textbtn" type="button">繼續</button><button id="sFirst" class="textbtn" type="button">從頭播</button><button id="sClose" class="textbtn" type="button">關閉</button></div>
 </section>
 
 <button id="mute" type="button" aria-label="關閉音樂" aria-pressed="false">
